@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>conditional statement</title>
+    </head>
+    <body>
+        <p>click the button to get time based greeting </p>
+        <button onclick="myFunction()">try it</button>
+        <p id ="hour"></p>
+        <p id ="greeting"></p>
+        <script>
+            function myFunction() {
+                var greeting;
+                var hour = new Date().getHours();
+                if(hour<10){
+                    greeting = "Good morning";
+                } else if (hour < 20) {
+                    greeting = "Good day";
+                } else {
+                    greeting = "Good evening";
+                }
+            
+            document.getElementById("hour").innerHTML = "The curren time is: " + hour;
+            document.getElementById("greeting").innerHTML = greeting;
+
+            }
+            </script>
+    </body>
+    
+</html>
